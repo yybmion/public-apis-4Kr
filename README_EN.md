@@ -450,6 +450,7 @@
 | [Naver CLOVA Speech](https://www.ncloud.com/product/aiService/clovaSpeech)                        | Voice recognition and STT service                         | `apiKey` |
 | [Upstage Document AI](https://developers.upstage.ai/docs/capabilities/parse/document-parsing)      | Document parsing, layout analysis, information extraction | `apiKey` |
 | [Upstage Solar LLM](https://developers.upstage.ai/docs/capabilities/generate/chat)                 | Conversational LLM, Document AI, OCR, Embedding           | `apiKey` |
+| [HumanShot GEO Probe](https://humanshot.dev/openapi.json) | ChatGPT web search and source links from South Korea, Japan, or the US. `POST /v1/chat`, 0.06 USDC per call via x402 on Solana mainnet | `No` |
 
 **[⬆ Back to Table of Contents](#table-of-contents)**
 
