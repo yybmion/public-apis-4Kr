@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  2026년 11월 8일 기준 최신 정보로 업데이트되었으며, 앞으로도 주기적으로 업데이트 할 예정입니다.
+  2026년 12월 8일 기준 최신 정보로 업데이트되었으며, 앞으로도 주기적으로 업데이트 할 예정입니다.
 </p>
 
 <details>
@@ -305,6 +305,7 @@
 | [신한은행 Open API](https://openapi.shinhan.com/)                     | 신한금융그룹 통합 API 서비스                      | `OAuth`       |
 | [우리은행 Open API](https://developer.wooribank.com/apiservice)       | 핀테크 개발자 원스탑 지원 서비스                     | `OAuth`       |
 | [카카오페이](https://developers.kakaopay.com/)                        | 온라인 결제, 정기결제, 송금 등 종합 결제 솔루션           | `OAuth`       |
+| [키움증권 REST API](https://openapi.kiwoom.com/main/home)              | 국내 주식 시세·주문·잔고 조회 REST API 및 실시간 WebSocket | `OAuth`       |
 | [토스페이 API](https://docs-pay.toss.im/reference)                    | 토스를 통한 결제 서비스 API (TLS 1.2+ 필수)        | `apiKey`      |
 | [토스페이먼츠](https://docs.tosspayments.com/reference)               | 통합 결제 API (카드, 가상계좌, 간편결제)             | `apiKey`      |
 | [페이코(PAYCO)](https://developers.payco.com/guide)                   | NHN 통합 ID 및 멤버십 연동 서비스                 | `OAuth`       |
@@ -315,8 +316,10 @@
 | [한국은행 Open API](https://ecos.bok.or.kr/api/)                      | 경제통계정보 제공 API                          | `apiKey`      |
 | [한국투자증권 KIS API](https://apiportal.koreainvestment.com/intro)   | 국내외 주식 시세 및 주문 API                     | `OAuth`       |
 | [CODEF API](https://developer.codef.io/)                              | 금융, 보험, 통신 데이터 통합 연동                   | `OAuth`       |
+| [DB증권 Open API](https://openapi.dbsec.co.kr/)                       | 국내·해외 주식 및 선물옵션 시세·주문 API              | `OAuth`       |
 | [KB API 포탈](https://apiportal.kbfg.com/)                            | KB금융그룹 종합 금융 API 서비스 (800+ API 제공)     | `OAuth`       |
 | [KB국민은행 Open API](https://obizapi.kbstar.com/quics?page=C108082)  | KB 종합 금융서비스 및 BaaS 플랫폼                 | `OAuth`       |
+| [LS증권 Open API](https://openapi.ls-sec.co.kr/)                      | 국내외 주식·선물옵션 시세, 주문, 실시간 시세 API (구 이베스트투자증권) | `OAuth`       |
 | [NH농협은행 Open API](https://developers.nonghyup.com/center/CE_1020) | 농협 금융 API 개발자센터                        | `OAuth`       |
 
 **[⬆ 목차로 돌아가기](#목차)**
@@ -806,6 +809,6 @@
 
 ---
 
-**마지막 업데이트**: 2026년 11월 8일
+**마지막 업데이트**: 2026년 12월 8일
 
 **총 API/리소스 수**: 300+(데이터셋/데이터 포털/통계 지표 포함)
