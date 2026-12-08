@@ -20,7 +20,7 @@
 
 
 <p align="center">
-  Updated with the latest information as of November 8, 2026, and will be periodically updated going forward.
+  Updated with the latest information as of December 8, 2026, and will be periodically updated going forward.
 </p>
 
 <details>
@@ -300,6 +300,7 @@
 | [Bank of Korea Open API](https://ecos.bok.or.kr/api/)                              | Economic statistics information providing API                                                | `apiKey`      |
 | [Bootpay API](https://docs.bootpay.co.kr/)                                         | Unified PG integration service supporting multiple payment gateways (Inicis, KCP, Danal, etc.) | `apiKey`      |
 | [CODEF API](https://developer.codef.io/)                                           | Finance, insurance, telecommunications data integration API                                  | `OAuth`       |
+| [DB Securities Open API](https://openapi.dbsec.co.kr/)                              | Domestic/overseas stock and futures/options quotes and order API                            | `OAuth`       |
 | [Financial Services Commission Financial Public Data Open API](https://www.fsc.go.kr/in060301) | 110 APIs across 10 topics including companies, financial institutions, disclosures, capital markets, market prices, and financial products | `apiKey` |
 | [Hana Financial Group Open API](https://www.hanafnapimarket.com/)                  | Hana Financial Group API marketplace                                                             | `OAuth`       |
 | [HYPHEN API Marketplace](https://hyphen.im/)                                       | KSNet subsidiary data API marketplace with 500+ APIs                                         | `apiKey`      |
@@ -307,8 +308,10 @@
 | [KB API Portal](https://apiportal.kbfg.com/)                                       | KB Financial Group comprehensive financial API service (800+ APIs provided)                   | `OAuth`       |
 | [KB Kookmin Bank Open API](https://obizapi.kbstar.com/quics?page=C108082)          | KB comprehensive financial services and BaaS platform                                        | `OAuth`       |
 | [KFTC Open Banking](https://openapi.kftc.or.kr/service/openBanking)                | Integrated account inquiry, transfer, and payment services for 19+ banks                     | `OAuth`       |
+| [Kiwoom Securities REST API](https://openapi.kiwoom.com/main/home)                 | Domestic stock quotes, orders, balance REST API and real-time WebSocket                      | `OAuth`       |
 | [Korea Eximbank Open API](https://www.koreaexim.go.kr/ir/HPHKIR019M01)             | Current exchange rates, loan rates, international rates                                      | `apiKey` |
 | [Korea Investment Securities KIS API](https://apiportal.koreainvestment.com/intro) | Domestic and overseas stock quotes and order API                            | `OAuth`       |
+| [LS Securities Open API](https://openapi.ls-sec.co.kr/)                             | Domestic/overseas stock and futures/options quotes, orders, real-time data (formerly eBest)  | `OAuth`       |
 | [Naver Pay API](https://developers.pay.naver.com/)                                 | Naver Pay payment, regular payment, automatic payment API                                    | `OAuth`       |
 | [NH Nonghyup Bank Open API](https://developers.nonghyup.com/center/CE_1020)        | Nonghyup financial API developer center                                                      | `OAuth`       |
 | [PAYCO](https://developers.payco.com/guide)                                        | NHN integrated ID and membership integration service                                         | `OAuth`       |
@@ -810,7 +813,7 @@ This project is distributed under the MIT License.
 
 ---
   
-**Last Updated**: November 8, 2026
+**Last Updated**: December 8, 2026
 
 **Total API/Resource Count**: 300+ (including datasets/data portals/statistical indicators)
 
