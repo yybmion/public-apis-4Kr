@@ -1182,6 +1182,7 @@
 | [USAJOBS](https://developer.usajobs.gov/) | 미국 정부 구인 게시판 | `apiKey` | Yes | Unknown |
 | [WhatJobs](https://www.whatjobs.com/affiliates) | 직업 검색 엔진 | `apiKey` | Yes | Unknown |
 | [ZipRecruiter](https://www.ziprecruiter.com/publishers) | 구인 검색 앱 및 웹사이트 | `apiKey` | Yes | Unknown |
+| [Tivrin Jobs & Salary Intelligence](https://tivrin.com/openapi.json) | 28개국 500,000+ 채용 공고, 비자 스폰서십, 급여 벤치마크, 기업 디렉터리 OpenAPI 및 MCP 엔드포인트 (`https://tivrin.com/tools`) | No | Yes | Yes |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
