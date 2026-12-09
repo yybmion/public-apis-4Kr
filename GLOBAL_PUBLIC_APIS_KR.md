@@ -1196,6 +1196,7 @@
 | [Deepcode](https://www.deepcode.ai) | 코드 검토를 위한 AI | No | Yes | Unknown |
 | [Dialogflow](https://cloud.google.com/dialogflow/docs/) | 자연어 처리 | `apiKey` | Yes | Unknown |
 | [EXUDE-API](http://uttesh.com/exude-api/) | 텍스트 데이터에서 중지 단어, 파생 단어를 필터링하는 기본 방법에 사용됩니다. | No | Yes | Yes |
+| [Free LLM API Hub](https://freellmapihub.com/api/) | 무료 등급이나 체험 크레딧을 제공하는 LLM API 제공업체의 공개 데이터셋(MIT), 항목마다 확인 날짜와 공식 문서 링크 포함 | No | Yes | Yes |
 | [Groq](https://console.groq.com/docs/quickstart) | 무료 등급의 빠른 AI 추론 API, Llama, Mixtral, Gemma 모델 지원 | `apiKey` | Yes | Yes |
 | [Hirak FaceAPI](https://faceapi.hirak.site/) | 얼굴 인식, 연령 추정/성별 추정을 통한 얼굴 인식, 정확, 할당량 제한 없음 | `apiKey` | Yes | Unknown |
 | [Hugging Face](https://huggingface.co) | NLP, 컴퓨터 비전 및 오디오용 추론 API를 갖춘 AI 모델 허브 | `apiKey` | Yes | Yes |
