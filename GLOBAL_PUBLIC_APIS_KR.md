@@ -433,6 +433,7 @@
 | [Exchangeratesapi.io](https://exchangeratesapi.io?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) | 통화 변환을 통한 환율 | `apiKey` | Yes | Yes |
 | [Fixer](https://fixer.io?utm_source=Github&utm_medium=Referral&utm_campaign=Public-apis-repo-Best-sellers) | 환율 및 통화 변환 | `apiKey` | No | Unknown |
 | [1Forge](https://1forge.com/forex-data-api/api-documentation) | 외환 시장 데이터 | `apiKey` | Yes | Unknown |
+| [AllRatesToday](https://allratestoday.com/docs/) | 160개 이상 통화의 실시간 및 과거 환율과 중앙은행·세무 당국의 공식 환율 | `apiKey` | Yes | Yes |
 | [Amdoren](https://www.amdoren.com/currency-api/) | 150개 이상의 통화를 지원하는 무료 통화 API | `apiKey` | Yes | Unknown |
 | [Bank of Russia](https://www.cbr.ru/development/SXML/) | 환율 및 통화 변환 | No | Yes | Unknown |
 | [Currency-api](https://github.com/fawazahmed0/currency-api#readme) | 150개 이상의 통화를 지원하고 환율 제한이 없는 무료 환율 API | No | Yes | Yes |
