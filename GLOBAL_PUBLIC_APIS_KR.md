@@ -1002,6 +1002,7 @@
 | [positionstack](https://positionstack.com/) | 정방향 및 역방향 일괄 지오코딩 REST API | `apiKey` | Yes | Unknown |
 | [Postali](https://postali.app/api) | 멕시코 우편 번호 API | No | Yes | Yes |
 | [PostcodeData.nl](http://api.postcodedata.nl/v1/postcode/?postcode=1211EP&streetnumber=60&ref=domeinnaam.nl&type=json) | 네덜란드 주소의 우편번호 기반 지리위치 데이터 제공 | No | No | Unknown |
+| [PostcodeDog](https://postcode.dog/developers) | 82개국 우편번호 조회, 도시 검색 및 주소 파싱 API (한국어 UI 및 OpenAPI 3.1 지원) | No | Yes | Yes |
 | [Postcodes.io](https://postcodes.io) | 영국의 우편번호 조회 및 지리위치 | No | Yes | Yes |
 | [PostalCodes](https://postalcodes.info/api) | 우편번호 검색, 국가 수출, 주소 검증 데이터 | No | Yes | Unknown |
 | [Queimadas INPE](https://queimadas.dgi.inpe.br/queimadas/dados-abertos/) | 열 집중 데이터에 대한 액세스(산불 가능성) | No | Yes | Unknown |
