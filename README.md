@@ -543,6 +543,7 @@
 |-----------------------------------------------------------------------------------|----------------------|-----------|
 | [전기차 충전소 정보](https://www.data.go.kr/data/15076352/openapi.do)                     | 전국 전기차 충전소 위치 및 상태정보 | `apiKey`  |
 | [한국전력 전기요금](https://www.kepco.co.kr/home/disclosure/pbdata/pbdatasystem/conts.do) | 전기 사용량 및 요금 정보       | `apiKey`  |
+| [EU C&I BESS Grid Compliance API](https://eu-bess-grid-mcp.srchesterjohn.workers.dev/docs) | 유럽 상업·산업용 배터리에너지저장장치(BESS) 계통연계(VDE-AR-N 4110·ENTSO-E·EU 2016/631) 및 50kWh~5MWh 규격 조회 오픈 API | No |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
