@@ -453,6 +453,7 @@
 | [ETRI AI Open API](https://epretx.etri.re.kr/)                                             | ETRI에서 개발된 최첨단 인공지능 기술 제공                 | `apiKey` |
 | [Upstage Document AI](https://developers.upstage.ai/docs/capabilities/parse/document-parsing) | 문서 파싱, 레이아웃 분석, 정보 추출                | `apiKey` |
 | [Upstage Solar LLM](https://developers.upstage.ai/docs/capabilities/generate/chat)            | 대화형 LLM, Document AI, OCR, Embedding | `apiKey` |
+| [HumanShot GEO Probe](https://humanshot.dev/openapi.json) | 한국·일본·미국 위치의 ChatGPT 웹 검색 답변과 출처 링크. `POST /v1/chat`, Solana 메인넷 x402로 호출당 0.06 USDC | `No` |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
