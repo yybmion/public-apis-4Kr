@@ -428,6 +428,7 @@
 | [Airbnb API](https://www.airbnb.com/help/article/3418)                                    | 숙소 관리, 예약 관리 (B2B 파트너십 필수) | `OAuth`  |
 | [건축HUB 건축물대장정보](https://www.data.go.kr/data/15134735/openapi.do) | 건축물대장 기본개요·총괄표제부·표제부·층별개요·전유공용면적 등 조회 | `apiKey` |
 | [건축HUB 주택인허가정보](https://www.data.go.kr/data/15136560/openapi.do) | 주택건설사업계획승인과 동·층·호별 개요, 주차장·부대복리시설 정보 조회 | `apiKey` |
+| [엔트릭 법원경매](https://ntriq.co.kr/docs/court-auction) | 법원경매 진행 물건 검색·상세·변경분 조회 (유료) | `apiKey` |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
