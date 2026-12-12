@@ -1431,6 +1431,7 @@
 | [PlaceKeanu](https://placekeanu.com/) | 회색조 및 어린 Keanu 옵션이 포함된 크기 조정 가능한 Keanu Reeves 자리 표시자 이미지 | No | Yes | Unknown |
 | [Readme typing SVG](https://github.com/DenverCoder1/readme-typing-svg) | 사용자 정의 가능한 텍스트 입력 및 삭제 SVG | No | Yes | Unknown |
 | [Remove.bg](https://www.remove.bg/api) | 이미지 배경 제거 | `apiKey` | Yes | Unknown |
+| [RemoveZero](https://removezero.com/api-docs) | 이커머스·증명사진 프리셋 및 스티커 외곽선을 지원하는 서버 사이드 AI 배경 제거 API | `apiKey` | Yes | No |
 | [ReSmush.it](https://resmush.it/api) | 사진 최적화 | No | No | Unknown |
 | [shutterstock](https://api-reference.shutterstock.com/) | 스톡 사진 및 비디오 | `OAuth` | Yes | Unknown |
 | [Sirv](https://apidocs.sirv.com/) | 최적화, 조작, 호스팅과 같은 이미지 관리 솔루션 | `apiKey` | Yes | Unknown |
