@@ -534,6 +534,7 @@
 | [Naver Blog API](https://developers.naver.com/docs/serviceapi/search/blog/blog.md)        | Naver Blog posting API                                                | `OAuth`   |
 | [Naver Cafe API](https://developers.naver.com/docs/login/cafe-api/cafe-api.md)            | Naver Cafe post writing and management                                | `OAuth`   |
 | [Sendbird Chat Platform API](https://sendbird.com/docs)                                   | Real-time chat, voice/video calls, AI chatbot features                | `apiKey` |
+| [Short Korea URL Shortener API](https://xn--0p4b.xn--3e0b707e/api-docs) | Custom Korean short links. Temporary links work without auth; an optional API key creates links under your account prefix. | `No` |
 
 **[⬆ Back to Table of Contents](#table-of-contents)**
 

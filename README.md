@@ -534,6 +534,7 @@
 | [카카오톡 메시지](https://developers.kakao.com/docs/latest/ko/kakaotalk-message/common) | 카카오톡 텍스트/이미지 메시지 전송                  | `OAuth`   |
 | [카카오톡 채널](https://developers.kakao.com/docs/latest/ko/kakaotalk-channel/common)   | 메시지 발송, 채널 관리                              | `OAuth`   |
 | [하이웍스 API](https://developers.hiworks.com/)                                         | 전자결재, 푸시 알림 기업용 협업 도구                | `apiKey`  |
+| [숏.한국 URL 단축 API](https://xn--0p4b.xn--3e0b707e/api-docs) | 한글 단축주소 생성. 비회원은 임시 주소, 선택 API 키로 본인 코드 주소 발급 | `No` |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
