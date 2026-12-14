@@ -321,6 +321,7 @@
 | [KB국민은행 Open API](https://obizapi.kbstar.com/quics?page=C108082)  | KB 종합 금융서비스 및 BaaS 플랫폼                 | `OAuth`       |
 | [LS증권 Open API](https://openapi.ls-sec.co.kr/)                      | 국내외 주식·선물옵션 시세, 주문, 실시간 시세 API (구 이베스트투자증권) | `OAuth`       |
 | [NH농협은행 Open API](https://developers.nonghyup.com/center/CE_1020) | 농협 금융 API 개발자센터                        | `OAuth`       |
+| [Webin Studio Korea KRX & Market Intelligence API](https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/) | 국내 KRX/KOSPI/KOSDAQ 2,700+ 상장사 한·영 기업 시그널·공시·밸류에이션(OpenDART 키 불필요) 및 Polymarket·Kalshi 예측시장·DeFi 리스크 API (무료 프리뷰 제공, 프로 API 키/x402 지원) | `apiKey` |
 
 **[⬆ 목차로 돌아가기](#목차)**
 

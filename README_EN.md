@@ -321,6 +321,7 @@
 | [Toss Pay API](https://docs-pay.toss.im/reference)                                 | Payment service API through Toss (TLS 1.2+ required)                                         | `apiKey`      |
 | [Toss Payments](https://docs.tosspayments.com/reference)                           | Integrated payment API (card, virtual account, simple payment)                               | `apiKey`      |
 | [Woori Bank Open API](https://developer.wooribank.com/apiservice)                  | Fintech developer one-stop support service                                                   | `OAuth`       |
+| [Webin Studio Korea KRX & Market Intelligence API](https://webinstudio-x402-mcp-gateway.thenthenthen.workers.dev/) | Bilingual (EN/KO) South Korea KRX/KOSPI/KOSDAQ corporate signals, valuations & disclosures across 2,700+ listed firms (no OpenDART key needed) plus Polymarket/Kalshi prediction odds & DeFi risk APIs (free preview, Pro API key & x402) | `apiKey` |
 
 **[⬆ Back to Table of Contents](#table-of-contents)**
 
