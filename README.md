@@ -399,6 +399,7 @@
 | [국가암정보센터 OPEN API](https://cancer.go.kr/lay1/S1T523C850/contents.do)        | 암 예방, 암정보, 암환자 생활백서, 암정보사전 콘텐츠 제공                  | `apiKey`      |
 | [식품안전나라 공공데이터활용](https://www.foodsafetykorea.go.kr/api/datasetList.do?menu_grp=MENU_GRP31&menu_no=17879&cl_cd=API_SRT01)              | HACCP 인증, 식품 회수·판매중지, 식품안전 관련 공공데이터 API              | `apiKey`      |
 | [중앙응급의료센터](https://www.e-gen.or.kr/nemc/open_api.do)                           | 병의원/약국 위치, AED 설치정보 등                                 | `apiKey`      |
+| [Health Vietnam](https://healthvietnam.com/en/ai-agent) | WHO 아시아-태평양 기준 임상 계산기 13종(BMI/TDEE, eGFR CKD-EPI 2021, HbA1c, FIB-4, 지질·혈압) 및 8개 언어 의학 검색·무인증 MCP ([한국어 디렉토리](https://github.com/healthvietnam/healthvietnam.com/tree/main/locales/ko)) | `No` |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
