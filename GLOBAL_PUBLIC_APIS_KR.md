@@ -1652,6 +1652,7 @@
 | [TheSportsDB](https://www.thesportsdb.com/api.php) | 크라우드소싱 스포츠 데이터 및 아트워크 | `apiKey` | Yes | Yes |
 | [Tredict](https://www.tredict.com/blog/oauth_docs/) | 활동, 건강 데이터 등을 가져오고 설정하세요. | `OAuth` | Yes | Unknown |
 | [Wger](https://wger.de/en/software/api) | 운동, 근육 또는 장비로서의 운동 관리자 데이터 | `apiKey` | Yes | Unknown |
+| [ParlayAPI (스포츠 기록 조회)](https://parlay-api.com/historical-coverage) | 종목과 출처별로 보관된 데이터의 행 수와 첫 경기일, 마지막 경기일 조회 | No | Yes | Yes |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
