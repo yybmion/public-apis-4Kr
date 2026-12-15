@@ -1491,6 +1491,7 @@
 | [USGS Water Services](https://waterservices.usgs.gov/) | 강과 호수의 수질 및 수위 정보 | No | Yes | No |
 | [World Bank](https://datahelpdesk.worldbank.org/knowledgebase/topics/125589) | 세계 데이터 | No | Yes | No |
 | [xMath](https://x-math.herokuapp.com/) | 무작위 수학적 표현 | No | Yes | Yes |
+| [CalculatorLib](https://calculatorlib.com/api/docs) | 금융·세금·급여·건강·수학·날짜 등 8,000개 이상의 계산기 검색과 실행, 67개 범주 단위 변환, 단계별 수학 풀이, 환율 조회. 한국어 포함 12개 언어 지원, 결과에 입력값과 공식 포함 | No | Yes | No |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
