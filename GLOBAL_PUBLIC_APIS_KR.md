@@ -284,6 +284,7 @@
 | [Tenders in Ukraine](https://tenders.guru/ua/api) | JSON 형식으로 우크라이나 조달 데이터 가져오기 | No | Yes | Unknown |
 | [Tomba email finder](https://tomba.io/api) | B2B 판매 및 이메일 마케팅을 위한 이메일 찾기 및 이메일 검증기 | `apiKey` | Yes | Yes |
 | [Trello](https://developers.trello.com/) | 프로젝트 정리 및 우선순위 설정을 위한 보드, 목록, 카드 | `OAuth` | Yes | Unknown |
+| [Vaneform](https://vaneform.com/docs/api) | 웹사이트 트래픽 추정치, 트래픽 유입 경로, 상위 국가, 검색 가시성 및 RDAP/WHOIS 도메인 인텔리전스 REST API (월 100크레딧 무료) | `apiKey` | Yes | Yes |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
