@@ -1597,6 +1597,7 @@
 | [Reddit](https://www.reddit.com/dev/api) | 인터넷의 홈페이지 | `OAuth` | Yes | Unknown |
 | [Revolt](https://developers.revolt.chat/api/) | Revolt 오픈 소스 Discord 대안 | `apiKey` | Yes | Unknown |
 | [Saidit](https://www.saidit.net/dev/api) | 오픈 소스 Reddit 클론 | `OAuth` | Yes | Unknown |
+| [SeedTopic](https://seedtopic.com/api-docs?lang=ko) | Reddit 마케팅 및 서브레딧 규정 사전 점검 REST API(OpenAPI 3.1, 한국어 문서 지원): 게시판 규정 조회, 예약 게시, 로그아웃 상태 공개 가시성 검증, 게시물 일일 노출 스크린샷, 48시간~30일 유지 보증 및 삭제 시 자동 환불. 유료 크레딧 기반(웹에서 무료 실시간 브랜드 Reddit 진단 제공) | `apiKey` | Yes | No |
 | [Slack](https://api.slack.com/) | 팀 인스턴트 메시징 | `OAuth` | Yes | Unknown |
 | [TamTam](https://dev.tamtam.chat/) | TamTam과 상호작용하는 Bot API | `apiKey` | Yes | Unknown |
 | [Telegram Bot](https://core.telegram.org/bots/api) | 봇을 위한 간소화된 HTTP 버전의 MTProto API | `apiKey` | Yes | Unknown |
