@@ -1321,6 +1321,7 @@
 | [Recreation Information Database](https://ridb.recreation.gov/) | 레크리에이션 지역, 연방 토지, 역사적 명소, 박물관 및 기타 명소/자원(미국) | `apiKey` | Yes | Unknown |
 | [Scoop.it](http://www.scoop.it/dev) | 콘텐츠 큐레이션 서비스 | `apiKey` | No | Unknown |
 | [Socrata](https://dev.socrata.com/) | 전 세계 정부, 비영리 단체, NGO의 공개 데이터에 액세스 | `OAuth` | Yes | Yes |
+| [Taro's Tarot Card Data](https://tarostarot.com/tarot-card-data) | 78장 타로 카드 구조화 오픈 데이터 및 조회/추출 REST API (CC BY 4.0, 1909년 퍼블릭 도메인 카드 이미지 포함) | No | Yes | Yes |
 | [Teleport](https://developers.teleport.org/) | 삶의 질 데이터 | No | Yes | Unknown |
 | [Umeå Open Data](https://opendata.umea.se/api/) | 스웨덴 북부 우메오(Umeå) 도시의 오픈 데이터 | No | Yes | Yes |
 | [Universities List](https://github.com/Hipo/university-domains-list) | 대학 이름, 국가 및 도메인 | No | Yes | Unknown |
