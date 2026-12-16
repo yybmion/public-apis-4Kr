@@ -421,6 +421,7 @@
 | [WorldCoinIndex](https://www.worldcoinindex.com/apiservice) | 암호화폐 가격 | `apiKey` | Yes | Unknown |
 | [ZMOK](https://zmok.io) | Ethereum JSON RPC API 및 Web3 공급자 | No | Yes | Unknown |
 | [Aperiodic](https://aperiodic.io) | Binance, OKX, Hyperliquid 등 거래소의 암호화폐 무기한 선물 시장 미시구조·유동성·주문 흐름 지표와 원시 체결·호가 데이터 (Parquet) | `apiKey` | Yes | Yes |
+| [DexTrading Story API](https://dextrading.com/ko/developers) | 코인이 왜 뜨는지 JSON으로 제공: 내러티브 테마, 뉴스 출처가 있는 이유, 날짜별 기록 (Solana·BNB Chain·Base·이더리움 등, 25개 언어). API 키 없이 무료: 웹사이트를 등록하고 그 페이지에 DexTrading 링크를 두면 해당 도메인에서 호출 가능 | No | Yes | Yes |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
