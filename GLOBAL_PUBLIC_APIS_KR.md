@@ -261,6 +261,7 @@
 
 | API | 설명 | 인증 | HTTPS | CORS |
 | :--- | --- | :---: | :---: | :---: |
+| [A7s Analytics (A7s.ai)](https://a7s.ai/ko/docs/api) | 웹 트래픽·AI 크롤러·실시간 방문자 통계를 JSON으로 조회하는 읽기 전용 HTTP 분석 API 및 원격 MCP 서버 (무료 플랜 월 100회 쿼리·5개 사이트, 유료 플랜 결제 매출 귀속 지원) | `apiKey` | Yes | No |
 | [Apache Superset](https://superset.apache.org/docs/api) | Superset에서 BI 대시보드 및 데이터 소스를 관리하는 API | `apiKey` | Yes | Yes |
 | [Charity Search](http://charityapi.orghunter.com/) | 비영리 자선단체 데이터 | `apiKey` | No | Unknown |
 | [Clearbit Logo](https://clearbit.com/docs#logo-api) | 회사 로고 검색 및 프로젝트에 임베딩 | `apiKey` | Yes | Unknown |
