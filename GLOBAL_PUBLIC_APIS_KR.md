@@ -1209,6 +1209,7 @@
 | [NLP Cloud](https://nlpcloud.io) | NER, 감정, 분류, 요약 등을 위해 spaCy 및 변환기를 사용하는 NLP API | `apiKey` | Yes | Unknown |
 | [OpenVisionAPI](https://openvisionapi.com) | 오픈 소스 모델 기반의 오픈 소스 컴퓨터 비전 API | No | Yes | Yes |
 | [Perspective](https://perspectiveapi.com) | 텍스트가 독성이 있거나 외설적이거나 모욕적이거나 위협적인 경우 확률을 반환하는 NLP API | `apiKey` | Yes | Unknown |
+| [QCode](https://qcode.cc) | AI 코딩 도구(Claude Code, Codex CLI, Cursor, Cline, Gemini CLI 등)를 위한 독립 API 서비스 — 단일 키로 Anthropic Messages, OpenAI, Gemini 프로토콜 지원 (개인 플랜 $9/30일~, 종량제 $4/7일~) | `apiKey` | Yes | Unknown |
 | [Roboflow Universe](https://universe.roboflow.com) | 사전 훈련된 컴퓨터 비전 모델 | `apiKey` | Yes | Yes |
 | [SkyBiometry](https://skybiometry.com/documentation/) | 얼굴 감지, 얼굴 인식 및 얼굴 그룹화 | `apiKey` | Yes | Unknown |
 | [TensorFeed](https://tensorfeed.ai/developers) | 실시간 AI 뉴스, 모델 가격, 서비스 상태, 에이전트 활동 피드 | No | Yes | Yes |
