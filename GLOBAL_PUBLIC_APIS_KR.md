@@ -1318,6 +1318,7 @@
 | [OpenCorporates](http://api.opencorporates.com/documentation/API-Reference) | 여러 국가의 기업 엔티티 및 임원에 대한 데이터 | `apiKey` | Yes | Unknown |
 | [OpenSanctions](https://www.opensanctions.org/docs/api/) | 국제 제재, 범죄, 정치적으로 노출된 인물에 관한 데이터 | No | Yes | Yes |
 | [PeakMetrics](https://rapidapi.com/peakmetrics-peakmetrics-default/api/peakmetrics-news) | 뉴스 기사 및 공개 데이터세트 | `apiKey` | Yes | Unknown |
+| [Points & Stays Travel Fine-Print](https://pointsandstays.com/data/) | 무료 무인증 CC BY 4.0 항공사 수하물 수수료, 리조트 수수료 면제, 관광세 및 포인트 전환 보너스 오픈 데이터 (OpenAPI 3.1 및 원격 MCP 지원) | No | Yes | Yes |
 | [Recreation Information Database](https://ridb.recreation.gov/) | 레크리에이션 지역, 연방 토지, 역사적 명소, 박물관 및 기타 명소/자원(미국) | `apiKey` | Yes | Unknown |
 | [Scoop.it](http://www.scoop.it/dev) | 콘텐츠 큐레이션 서비스 | `apiKey` | No | Unknown |
 | [Socrata](https://dev.socrata.com/) | 전 세계 정부, 비영리 단체, NGO의 공개 데이터에 액세스 | `OAuth` | Yes | Yes |
