@@ -1491,6 +1491,7 @@
 | [USGS Water Services](https://waterservices.usgs.gov/) | 강과 호수의 수질 및 수위 정보 | No | Yes | No |
 | [World Bank](https://datahelpdesk.worldbank.org/knowledgebase/topics/125589) | 세계 데이터 | No | Yes | No |
 | [xMath](https://x-math.herokuapp.com/) | 무작위 수학적 표현 | No | Yes | Yes |
+| [AuroraOval](https://auroraoval.com/docs) | 실시간 오로라 관측 점수, NOAA SOLAR1/DSCOVR 태양풍 Bz/Bt, Kp 예보 및 구름량 API (원격 MCP 지원) | No | Yes | Yes |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
