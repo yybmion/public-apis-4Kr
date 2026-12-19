@@ -1331,6 +1331,7 @@
 | [Wikidata](https://www.wikidata.org/w/api.php?action=help) | 위키미디어 재단에서 운영하는 공동 편집 지식 베이스 | `OAuth` | Yes | Unknown |
 | [Wikipedia](https://www.mediawiki.org/wiki/API:Main_page) | 미디어위키 백과사전 | No | Yes | Unknown |
 | [Yelp](https://www.yelp.com/developers/documentation/v3) | 지역 비즈니스 찾기 | `OAuth` | Yes | Unknown |
+| [ParcelPermit](https://parcelpermit.com/docs) | 미국 20개 주요 대도시 건축 허가, 시공사 이력 및 용도지역(Zoning) 공공 데이터 API (원격 MCP 지원) | No | Yes | Yes |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
