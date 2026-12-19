@@ -1800,6 +1800,7 @@
 | [Tripadvisor](https://developer-tripadvisor.com/home/) | 호텔, 레스토랑, 명소 또는 목적지에 대한 콘텐츠 평가 | `apiKey` | Yes | Unknown |
 | [Uber](https://developer.uber.com/products) | Uber 탑승 요청 및 가격 추정 | `OAuth` | Yes | Yes |
 | [Velib metropolis, Paris, France](https://www.velib-metropole.fr/donnees-open-data-gbfs-du-service-velib-metropole) | 벨리브 오픈 데이터 API | No | Yes | No |
+| [DOT Verdict](https://dotverdict.com/docs) | 미국 FMCSA USDOT/MC 화물운송사 검증, DOL OSHA 인용 기록 및 USCG 선박 증명서 조회 API (원격 MCP 지원) | No | Yes | Yes |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
