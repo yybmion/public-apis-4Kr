@@ -255,6 +255,7 @@
 | [행정안전부 행정표준코드](https://www.data.go.kr/data/15077871/openapi.do)                                                  | 법정동코드, 행정구역코드 등 표준코드 정보                                          | `apiKey` |
 | [환경공간정보서비스 지도 API](https://egis.me.go.kr/api/intro.do)                                                           | 환경부 토지피복지도, 환경주제도, 생태자연도 공간정보                                    | `apiKey` |
 | [NTIS 국가과학기술정보](https://www.ntis.go.kr/rndopen/api/mng/apiMain.do)                                               | 국가R&D 과제정보, 성과정보 메타데이터 검색                                        | `apiKey` |
+| [공공기관 경품 이벤트 모음](https://maldives7700-commits.github.io/llms.txt) | 대한민국 공공기관·지자체 경품 이벤트 마감일·경품·공식 링크와 2026~2027년 공휴일을 제공하는 무료 JSON API | ✕ |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
