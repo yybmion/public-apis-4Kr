@@ -1931,5 +1931,6 @@
 | [Weatherbit](https://www.weatherbit.io/api) | 날씨 | `apiKey` | Yes | Unknown |
 | [wttr.in](https://wttr.in/:help) | 터미널의 날씨는 JSON 출력을 지원합니다. | No | Yes | Yes |
 | [Yandex.Weather](https://yandex.com/dev/weather/) | 특정 위치의 기상 상태를 평가합니다. | `apiKey` | Yes | No |
+| [BaroWatch](https://barowatch.com/docs) | 독립형 웹/API 기압 강하 속도(d3h/d6h), 편두통 위험도, 대기질(AQI/AQHI) 및 낚시 기압 예보 (원격 MCP 지원) | No | Yes | Yes |
 
 **[⬆ 목차로 돌아가기](#목차)**
