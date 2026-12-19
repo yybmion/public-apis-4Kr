@@ -255,6 +255,7 @@
 | [Open National Assembly Information API](https://open.assembly.go.kr/portal/openapi/main.do)                | National Assembly member voting records, proposed bills, bill details, research reports                                                                                                              | `apiKey` |
 | [Policy Information Portal POINT](https://policy.nl.go.kr/pages/point/api.jsp)                              | Provides the latest policy trends, online government publications, and comprehensive policy information listings                                                                                     | `apiKey` |
 | [Small Business 365 API](https://bigdata.sbiz.or.kr/#/apiMain/dataApi/intro)                                | Nationwide store directory                                                                                                                                                                           | `apiKey` |
+| [Korea Public Events](https://maldives7700-commits.github.io/llms.txt)                           | Korean public institution giveaway events with deadlines, prizes, official links, and 2026-2027 public holidays as free JSON | No |
 
 **[⬆ Back to Table of Contents](#table-of-contents)**
 
