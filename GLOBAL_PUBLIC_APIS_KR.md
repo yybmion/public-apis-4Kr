@@ -421,6 +421,7 @@
 | [WorldCoinIndex](https://www.worldcoinindex.com/apiservice) | 암호화폐 가격 | `apiKey` | Yes | Unknown |
 | [ZMOK](https://zmok.io) | Ethereum JSON RPC API 및 Web3 공급자 | No | Yes | Unknown |
 | [Aperiodic](https://aperiodic.io) | Binance, OKX, Hyperliquid 등 거래소의 암호화폐 무기한 선물 시장 미시구조·유동성·주문 흐름 지표와 원시 체결·호가 데이터 (Parquet) | `apiKey` | Yes | Yes |
+| [Bitpont](https://www.bitpont.com/developers/free-access/) | 네트워크별 Bitpont Earn 시장의 수익률과 브리지 지원 네트워크 목록 조회 | No | Yes | Yes |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
