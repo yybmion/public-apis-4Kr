@@ -1883,6 +1883,7 @@
 | [TMDb](https://www.themoviedb.org/documentation/api) | 커뮤니티 기반 영화 데이터 | `apiKey` | Yes | Unknown |
 | [TrailerAddict](https://www.traileraddict.com/trailerapi) | TrailerAddict에서 예고편을 쉽게 삽입 | `apiKey` | No | Unknown |
 | [Trakt](https://trakt.docs.apiary.io/) | 영화 및 TV 데이터 | `apiKey` | Yes | Yes |
+| [TranscriptFetch](https://transcriptfetch.com/docs) | YouTube, TikTok, Instagram 영상 자막(스크립트) API: 영상 한 개부터 채널·재생목록 전체까지, 자막이 없으면 AI 음성 변환, 검색·모니터·원격 MCP 서버 제공. 유료: 성공한 요청당 1크레딧, 가입 시 50크레딧, 유료 플랜은 월 $5부터 | `apiKey` | Yes | No |
 | [TVDB](https://thetvdb.com/api-information) | 텔레비전 데이터 | `apiKey` | Yes | Unknown |
 | [TVMaze](http://www.tvmaze.com/api) | TV 쇼 데이터 | No | No | Unknown |
 | [uNoGS](https://rapidapi.com/unogs/api/unogsng) | 비공식 Netflix 온라인 글로벌 검색, 한 곳에서 모든 Netflix 지역 검색 | `apiKey` | Yes | Yes |
