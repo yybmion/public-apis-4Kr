@@ -637,7 +637,6 @@
 | [iLovePDF](https://developer.ilovepdf.com/) | PDF의 변환, 병합, 분할, 텍스트 추출 및 페이지 번호 추가. 월 250개 문서 무료 | `apiKey` | Yes | Yes |
 | [JIRA](https://developer.atlassian.com/server/jira/platform/rest-apis/) | JIRA는 버그 추적 및 민첩한 프로젝트 관리를 가능하게 하는 독점 문제 추적 제품입니다. | `OAuth` | Yes | Unknown |
 | [Mattermost](https://api.mattermost.com/) | 개발자 협업을 위한 오픈 소스 플랫폼 | `OAuth` | Yes | Unknown |
-| [Mercury](https://mercury.postlight.com/web-parser/) | 웹 파서 | `apiKey` | Yes | Unknown |
 | [Monday](https://api.developer.monday.com/docs) | Monday.com 계정 내 데이터에 프로그래밍 방식으로 액세스하고 업데이트합니다. | `apiKey` | Yes | Unknown |
 | [Notion](https://developers.notion.com/docs/getting-started) | 노션과 통합 | `OAuth` | Yes | Unknown |
 | [PandaDoc](https://developers.pandadoc.com) | DocGen 및 전자 서명 API | `apiKey` | Yes | No |
@@ -1285,6 +1284,7 @@
 | [TheNews](https://www.thenewsapi.com/) | 집계된 헤드라인, 주요 기사 및 실시간 뉴스 JSON API | `apiKey` | Yes | Yes |
 | [Trove](https://trove.nla.gov.au/about/create-something/using-api) | 1000개에 달하는 디지털 신문 컬렉션을 호주 국립도서관에서 검색하세요. | `apiKey` | Yes | Unknown |
 | [APITube](https://apitube.io/) | 감정 분석 및 개체 추출을 포함한 다국어 실시간 뉴스 검색 | `apiKey` | Yes | Yes |
+| [PipFeed](https://pipfeed.com/) | 기사 URL에서 제목, 본문, Markdown(HTML이 있는 경우)을 JSON으로 추출. 7일 500회 무료 체험 후 유료 | `apiKey` | Yes | Yes |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
