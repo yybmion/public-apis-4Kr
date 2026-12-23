@@ -421,6 +421,7 @@
 | [WorldCoinIndex](https://www.worldcoinindex.com/apiservice) | 암호화폐 가격 | `apiKey` | Yes | Unknown |
 | [ZMOK](https://zmok.io) | Ethereum JSON RPC API 및 Web3 공급자 | No | Yes | Unknown |
 | [Aperiodic](https://aperiodic.io) | Binance, OKX, Hyperliquid 등 거래소의 암호화폐 무기한 선물 시장 미시구조·유동성·주문 흐름 지표와 원시 체결·호가 데이터 (Parquet) | `apiKey` | Yes | Yes |
+| [Nano RPC (SomeNano)](https://node.somenano.com/) | 나노(XNO) 메인넷 공개 노드 RPC: 계정 잔액, 수신 대기 블록, 거래 내역, 블록 조회 (POST JSON) | No | Yes | Yes |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
