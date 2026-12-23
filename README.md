@@ -470,6 +470,7 @@
 | [G마켓/옥션 ESM Trading API](https://etapi.gmarket.com/category/%EA%B3%B5%EC%A7%80)                  | 이베이코리아 통합 판매자 도구           | `JWT`    |
 | [NHN커머스 개발자센터](https://devcenter.nhn-commerce.com/)                                          | 고도몰 API 연동 및 샘플 코드 제공       | `apiKey` |
 | [예스24 Open API](https://developers.yes24.com)                                                      | 예스24 상품검색 및 베스트셀러 API       | `apiKey` |
+| [AIddit 쇼핑몰 신고 대조 API](https://aiddit-shop.prompt-battle.workers.dev/api) | 쇼핑몰 주소로 통신판매업 신고 정보와 화면의 사업자번호 대조 | `No` |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
