@@ -306,6 +306,7 @@
 | [Non-Working Days](https://isdayoff.ru) | 러시아, 우크라이나, 벨라루스, 카자흐스탄의 근무일, 비근무일, 단축근무일 확인 간단한 API | No | Yes | Yes |
 | [Public Holidays](https://www.abstractapi.com/holidays-api) | 120개 이상 국가의 100년 이상의 국가, 지역, 종교 휴일 | `apiKey` | Yes | Yes |
 | [Russian Calendar](https://github.com/egno/work-calendar) | 날짜가 러시아 휴일인지 확인 | No | Yes | No |
+| [Tianji Ziwei](https://tianji-ziwei-a26.pages.dev/embed/) | 음력·간지 변환, 2027 정미년(丁未) 태세 및 12띠 궁합 무인증 JSON API (OpenAPI 3.1 지원) | No | Yes | Yes |
 | [UK Bank Holidays](https://www.gov.uk/bank-holidays.json) | 잉글랜드, 웨일스, 스코틀랜드, 북아일랜드의 은행 휴무일 | No | Yes | Unknown |
 
 **[⬆ 목차로 돌아가기](#목차)**
