@@ -1317,6 +1317,7 @@
 | [openAFRICA](https://africaopendata.org/) | 아프리카 오픈 데이터의 대규모 데이터 세트 저장소 | No | Yes | Unknown |
 | [OpenCorporates](http://api.opencorporates.com/documentation/API-Reference) | 여러 국가의 기업 엔티티 및 임원에 대한 데이터 | `apiKey` | Yes | Unknown |
 | [OpenSanctions](https://www.opensanctions.org/docs/api/) | 국제 제재, 범죄, 정치적으로 노출된 인물에 관한 데이터 | No | Yes | Yes |
+| [PC28](https://pc2f.cc/docs.html) | 캐나다 PC28 추첨 데이터: 2026-01-01 이후 144,000+ 회차, 합계/크기/홀짝 통계, 누락·연속 기록 (JSON·CSV, 키 불필요) | No | Yes | Yes |
 | [PeakMetrics](https://rapidapi.com/peakmetrics-peakmetrics-default/api/peakmetrics-news) | 뉴스 기사 및 공개 데이터세트 | `apiKey` | Yes | Unknown |
 | [Recreation Information Database](https://ridb.recreation.gov/) | 레크리에이션 지역, 연방 토지, 역사적 명소, 박물관 및 기타 명소/자원(미국) | `apiKey` | Yes | Unknown |
 | [Scoop.it](http://www.scoop.it/dev) | 콘텐츠 큐레이션 서비스 | `apiKey` | No | Unknown |
