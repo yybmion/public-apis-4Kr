@@ -1269,6 +1269,7 @@
 | [Chronicling America](http://chroniclingamerica.loc.gov/about/api/) | 의회 도서관의 수백만 페이지에 달하는 미국 역사 신문 액세스 | No | No | Unknown |
 | [Currents](https://currentsapi.services/) | 다양한 뉴스 소스, 블로그 및 포럼에서 발행된 최신 뉴스 | `apiKey` | Yes | Yes |
 | [Feedbin](https://github.com/feedbin/feedbin-api) | RSS 리더 | `OAuth` | Yes | Unknown |
+| [FinHot](https://finhot.wangdada8208.xyz/en/agent) | 중국·글로벌 금융 뉴스 및 시장 인텔리전스 REST API(영어/중국어 이중 언어): 인기 토픽 순위, 클러스터링된 이슈, 일간·주간·월간 브리핑, RSS 피드 및 원격 MCP 서버(읽기 전용 도구 7개)를 API 키 없이 무료 제공 (실시간 시세·거래 미지원) | No | Yes | Yes |
 | [Florida Man](https://github.com/juliayxhuang/florida-man-api#readme) | 날짜별 10,000개 이상의 Florida Man 헤드라인으로 구성된 정적 JSON 데이터세트 | No | Yes | Yes |
 | [GNews](https://gnews.io/) | 다양한 출처의 뉴스 검색 | `apiKey` | Yes | Yes |
 | [Graphs for Coronavirus](https://corona.dnsforfamily.com/api.txt) | 코로나바이러스에 대한 각 국가별 및 전세계 그래프. 일일 업데이트 | No | Yes | Yes |
