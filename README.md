@@ -517,6 +517,7 @@
 | [KMDb 시네마테크KOFA 상영일정](https://www.kmdb.or.kr/info/api/apiDetail/3)       | 한국영상자료원 상암본원 시네마테크 상영일정 (2002년~현재)           | `apiKey` |
 | [KMDb 영화상세정보](https://www.kmdb.or.kr/info/api/apiDetail/6)               | 한국영화 제명, 제작년도, 제작사, 크레딧, 줄거리, 장르, 키워드 등 상세정보 | `apiKey` |
 | [SOOP](https://developers.afreecatv.com/?szWork=openapi)                 | SOOP 방송 리스트, 카테고리 정보                         | `apiKey` |
+| [골문티비 리그 순위](https://thesportswave.net/developers) | KBO·K리그·KBL·WKBL·V리그 순위와 팀별 전적을 JSON으로 제공 | `No` |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
