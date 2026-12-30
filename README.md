@@ -576,6 +576,7 @@
 | [KOTRA 해외시장뉴스 Open API](https://dream.kotra.or.kr/kotranews/cms/com/index.do?MENU_ID=710) | 해외시장 뉴스, 국가정보, 상품DB 등 해외진출 데이터 제공 | `apiKey` |
 | [Open DART API](https://opendart.fss.or.kr/)                       | 상장법인 공시보고서 원문, 주요 재무정보 및 기업 개황 데이터      | `apiKey` |
 | [고용24 Open API](https://www.work24.go.kr/cm/e/a/0110/selectOpenApiIntro.do) | 채용·직업정보와 직업훈련 과정 조회 (기업회원 신청·인증키 심사 필요) | `apiKey` |
+| [촘촘 API](https://chom.kr/docs/api) | 사업자등록번호, 상호명으로 휴·폐업 상태와 기업정보 조회 | `apiKey` |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
