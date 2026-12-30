@@ -1609,6 +1609,7 @@
 | [Twitter](https://developer.twitter.com/en/docs) | Twitter 데이터 읽기 및 쓰기 | `OAuth` | Yes | No |
 | [vk](https://vk.com/dev/sites) | vk 데이터 읽기 및 쓰기 | `OAuth` | Yes | Unknown |
 | [Xquik](https://docs.xquik.com/api-reference/overview) | X 데이터 조회, 게시, 모니터링 및 웹훅. Not affiliated with X Corp. | `apiKey` | Yes | Unknown |
+| [Rizamo](https://rizamo.com) | 소셜 미디어 게시물을 예약·게시하고, 성과를 조회하고, 댓글과 메시지에 답장하기 위한 API | `apiKey` | Yes | Unknown |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
