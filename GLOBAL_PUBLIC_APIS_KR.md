@@ -1754,6 +1754,7 @@
 | [Land Transport Authority DataMall, Singapore](https://datamall.lta.gov.sg/content/dam/datamall/datasets/LTA_DataMall_API_User_Guide.pdf) | 싱가포르 교통 정보 | `apiKey` | No | Unknown |
 | [Metro Lisboa](http://app.metrolisboa.pt/status/getLinhas.php) | 지하철 노선 지연 | No | No | No |
 | [Navitia](https://doc.navitia.io/) | 교통 데이터로 멋진 것을 만들기 위한 개방형 API | `apiKey` | Yes | Unknown |
+| [NuboTrip](https://nubotrip.com/api/public/travel-dossier.json) | 14개국 비자·입국신고서 규정, 로밍 vs 5G eSIM 요금, EU261 보상 및 원격 MCP JSON API | No | Yes | Yes |
 | [Open Charge Map](https://openchargemap.org/site/develop/api) | 전기 자동차 충전 위치의 전 세계 공공 등록소 | `apiKey` | Yes | Yes |
 | [OpenSky Network](https://opensky-network.org/apidoc/index.html) | 무료 실시간 ADS-B 항공 데이터 | No | Yes | Unknown |
 | [Railway Transport for France](https://www.digital.sncf.com/startup/api) | SNCF 공개 API | `apiKey` | Yes | Unknown |
