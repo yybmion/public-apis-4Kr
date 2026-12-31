@@ -593,6 +593,7 @@
 | [Wandbox](https://github.com/melpon/wandbox/blob/master/kennel2/API.rst) | wandbox.org에 언급된 35개 이상의 언어를 지원하는 코드 컴파일러 | No | Yes | Unknown |
 | [WebScraping.AI](https://webscraping.ai/) | 프록시와 JS 렌더링이 내장된 웹 스크래핑 API | `apiKey` | Yes | Yes |
 | [ZenRows](https://www.zenrows.com/) | JS 렌더링 및 회전 프록시를 제공하면서 안티봇 솔루션을 우회하는 웹 스크래핑 API | `apiKey` | Yes | Unknown |
+| [LogBrew](https://docs.logbrew.co/ko/reference/telemetry-api) | 에러 모니터링, 로그, 분산 트레이싱, 제품 분석 REST 및 OpenTelemetry(OTLP) API | `apiKey` | Yes | Yes |
 
 **[⬆ 목차로 돌아가기](#목차)**
 
