@@ -1535,6 +1535,7 @@
 | [SecurityTrails](https://securitytrails.com/corp/apidocs) | 현재 및 과거 WHOIS, DNS 레코드 등 도메인 및 IP 관련 정보 | `apiKey` | Yes | Unknown |
 | [Shodan](https://developer.shodan.io/) | 인터넷에 연결된 기기를 위한 검색 엔진 | `apiKey` | Yes | Unknown |
 | [Spyse](https://spyse-dev.readme.io/reference/quick-start) | 모든 인터넷 자산의 데이터에 액세스하고 강력한 공격 표면 관리 애플리케이션 구축 | `apiKey` | Yes | Unknown |
+| [Sumlator](https://sumlator.com/developers) | 660만+ 웹사이트의 기술 스택, HTTP 보안 헤더, TLS/SSL, DNS/SPF/DMARC, 1.26억 도메인 백링크 그래프를 조회하는 무료 공개 JSON API (키 불필요) | No | Yes | Yes |
 | [Threat Jammer](https://threatjammer.com/docs/index) | 엄선된 위협 인텔리전스 데이터를 통한 위험 평가 서비스 | `apiKey` | Yes | Unknown |
 | [UK Police](https://data.police.uk/docs/) | 영국 경찰 데이터 | No | Yes | Unknown |
 | [Virushee](https://api.virushee.com/) | Virushee 파일/데이터 스캔 | No | Yes | Yes |
